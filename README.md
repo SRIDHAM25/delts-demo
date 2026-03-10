@@ -1,2 +1,2 @@
 # delts-demo
-demo to understand git 
+demo to understand git hub
